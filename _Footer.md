@@ -1,1 +1,1 @@
-here is a footer
+All code in the repository was made under duress from a certain teacher
